@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:42:41.717Z",
+  "generatedAt": "2026-12-02T14:46:23.752Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 191,
-          "name": "01/12/2026",
-          "airdate": "2026-12-01",
-          "airtime": "06:00",
-          "summary": "Harry is left facing a life-changing dilemma. Doubts begin to creep in for Linda. Cindy's actions continue to have consequences.",
-          "url": "https://www.tvmaze.com/episodes/3816229/eastenders-2026-12-01-01122026"
-        },
         {
           "season": 2026,
           "number": 192,
@@ -106,6 +97,33 @@
           "airtime": "06:00",
           "summary": "The fallout from a decision leaves a family divided. The Brannings and Beales throw Oscar a surprise birthday party.",
           "url": "https://www.tvmaze.com/episodes/3833128/eastenders-2026-12-17-17122026"
+        },
+        {
+          "season": 2026,
+          "number": 202,
+          "name": "21/12/2026",
+          "airdate": "2026-12-21",
+          "airtime": "06:00",
+          "summary": "It's tense between the Fox-Brannings following Denise's decision. Peter acts on impulse. Linda is stressed by last-minute wedding plans.",
+          "url": "https://www.tvmaze.com/episodes/3841703/eastenders-2026-12-21-21122026"
+        },
+        {
+          "season": 2026,
+          "number": 203,
+          "name": "22/12/2026",
+          "airdate": "2026-12-22",
+          "airtime": "06:00",
+          "summary": "Tension grows within the Beales and the Brannings. Kim remains firm on her position. Linda deals with an unexpected development.",
+          "url": "https://www.tvmaze.com/episodes/3841704/eastenders-2026-12-22-22122026"
+        },
+        {
+          "season": 2026,
+          "number": 204,
+          "name": "23/12/2026",
+          "airdate": "2026-12-23",
+          "airtime": "06:00",
+          "summary": "The women of Walford prepare to celebrate Linda's hen party. Max and Ian have to join forces. Kat struggles in the lead-up to Christmas.",
+          "url": "https://www.tvmaze.com/episodes/3841705/eastenders-2026-12-23-23122026"
         }
       ]
     },
