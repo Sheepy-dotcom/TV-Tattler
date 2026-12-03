@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:46:23.752Z",
+  "generatedAt": "2026-12-03T19:12:54.971Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 192,
-          "name": "02/12/2026",
-          "airdate": "2026-12-02",
-          "airtime": "06:00",
-          "summary": "Tensions rise as a secret threatens to come to light. Denise faces a heartbreaking setback. Penny grows increasingly anxious about the future.",
-          "url": "https://www.tvmaze.com/episodes/3816230/eastenders-2026-12-02-02122026"
-        },
         {
           "season": 2026,
           "number": 193,
@@ -124,6 +115,15 @@
           "airtime": "06:00",
           "summary": "The women of Walford prepare to celebrate Linda's hen party. Max and Ian have to join forces. Kat struggles in the lead-up to Christmas.",
           "url": "https://www.tvmaze.com/episodes/3841705/eastenders-2026-12-23-23122026"
+        },
+        {
+          "season": 2026,
+          "number": 205,
+          "name": "24/12/2026",
+          "airdate": "2026-12-24",
+          "airtime": "06:00",
+          "summary": "The residents of Walford enjoy the carol concert. Max starts to worry. Mo attempts to lift the Slaters' spirits.",
+          "url": "https://www.tvmaze.com/episodes/3841706/eastenders-2026-12-24-24122026"
         }
       ]
     },
