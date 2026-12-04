@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:12:54.971Z",
+  "generatedAt": "2026-12-04T12:29:52.240Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 193,
-          "name": "03/12/2026",
-          "airdate": "2026-12-03",
-          "airtime": "06:00",
-          "summary": "The fallout from a bombshell revelation continues. Family tensions reach breaking point.",
-          "url": "https://www.tvmaze.com/episodes/3816231/eastenders-2026-12-03-03122026"
-        },
         {
           "season": 2026,
           "number": 194,
@@ -124,6 +115,24 @@
           "airtime": "06:00",
           "summary": "The residents of Walford enjoy the carol concert. Max starts to worry. Mo attempts to lift the Slaters' spirits.",
           "url": "https://www.tvmaze.com/episodes/3841706/eastenders-2026-12-24-24122026"
+        },
+        {
+          "season": 2026,
+          "number": 206,
+          "name": "25/12/2026 (Part 1)",
+          "airdate": "2026-12-25",
+          "airtime": "19:40",
+          "summary": "The residents of Walford prepare to celebrate Christmas, but events are soon derailed by shocking discoveries.",
+          "url": "https://www.tvmaze.com/episodes/3841707/eastenders-2026-12-25-25122026-part-1"
+        },
+        {
+          "season": 2026,
+          "number": 207,
+          "name": "25/12/2026 (Part 2)",
+          "airdate": "2026-12-25",
+          "airtime": "22:10",
+          "summary": "The day's events are soon derailed by shocking discoveries.",
+          "url": "https://www.tvmaze.com/episodes/3841708/eastenders-2026-12-25-25122026-part-2"
         }
       ]
     },
