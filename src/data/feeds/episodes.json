@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:29:52.240Z",
+  "generatedAt": "2026-12-05T00:29:44.601Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -133,6 +133,15 @@
           "airtime": "22:10",
           "summary": "The day's events are soon derailed by shocking discoveries.",
           "url": "https://www.tvmaze.com/episodes/3841708/eastenders-2026-12-25-25122026-part-2"
+        },
+        {
+          "season": 2026,
+          "number": 208,
+          "name": "26/12/2026",
+          "airdate": "2026-12-26",
+          "airtime": "06:00",
+          "summary": "As Christmas fallout continues, old wounds prove difficult to heal.Relationships are tested as some residents look to the future while others remain stuck in the past.",
+          "url": "https://www.tvmaze.com/episodes/3841709/eastenders-2026-12-26-26122026"
         }
       ]
     },
