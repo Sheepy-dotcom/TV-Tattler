@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:24:38.951Z",
+  "generatedAt": "2026-12-06T14:27:48.588Z",
   "people": {
     "william-roache": {
       "source": "wikidata",
@@ -721,6 +721,7 @@
       "source": "wikidata",
       "qid": "Q7369167",
       "wikipedia": "https://en.wikipedia.org/wiki/Ross_Adams",
+      "dateOfBirth": "1984-05-05",
       "imageSuggestion": {
         "file": "File:Ross_Adams_2023.jpg",
         "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ross_Adams_2023.jpg/1280px-Ross_Adams_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
