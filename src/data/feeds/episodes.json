@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:09:26.094Z",
+  "generatedAt": "2026-12-08T09:25:22.049Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 194,
-          "name": "07/12/2026",
-          "airdate": "2026-12-07",
-          "airtime": "06:00",
-          "summary": "The Hawkins family remains divided as tensions continue to rise. A surprise return to Walford leaves Sean concerned.",
-          "url": "https://www.tvmaze.com/episodes/3826218/eastenders-2026-12-07-07122026"
-        },
         {
           "season": 2026,
           "number": 195,
