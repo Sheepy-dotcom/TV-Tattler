@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:02:51.850Z",
+  "generatedAt": "2026-12-10T02:09:00.730Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 196,
-          "name": "09/12/2026",
-          "airdate": "2026-12-09",
-          "airtime": "06:00",
-          "summary": "The weight of a difficult decision falls on Jack's shoulders. Gemma tries to make peace with her neighbours. One family prepares to bid farewell to Walford.",
-          "url": "https://www.tvmaze.com/episodes/3826220/eastenders-2026-12-09-09122026"
-        },
         {
           "season": 2026,
           "number": 197,
@@ -133,6 +124,15 @@
           "airtime": "06:00",
           "summary": "Plans begin to unravel as pressure mounts for several Albert Square residents.",
           "url": "https://www.tvmaze.com/episodes/3841710/eastenders-2026-12-30-30122026"
+        },
+        {
+          "season": 2026,
+          "number": 210,
+          "name": "31/12/2026",
+          "airdate": "2026-12-31",
+          "airtime": "19:45",
+          "summary": "As Walford prepares to welcome the New Year, anticipation builds across the Square.",
+          "url": "https://www.tvmaze.com/episodes/3841711/eastenders-2026-12-31-31122026"
         }
       ]
     },
