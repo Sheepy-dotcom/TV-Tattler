@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:48:25.237Z",
+  "generatedAt": "2026-12-11T13:13:11.069Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 197,
-          "name": "10/12/2026",
-          "airdate": "2026-12-10",
-          "airtime": "06:00",
-          "summary": "A departure takes an unexpected turn. Linda is left questioning her future. Yolande attempts to play peacemaker. A revelation puts someone in Sean's sights.",
-          "url": "https://www.tvmaze.com/episodes/3826221/eastenders-2026-12-10-10122026"
-        },
         {
           "season": 2026,
           "number": 198,
@@ -133,6 +124,15 @@
           "airtime": "19:45",
           "summary": "As Walford prepares to welcome the New Year, anticipation builds across the Square.",
           "url": "https://www.tvmaze.com/episodes/3841711/eastenders-2026-12-31-31122026"
+        },
+        {
+          "season": 2027,
+          "number": 1,
+          "name": "01/01/2027",
+          "airdate": "2027-01-01",
+          "airtime": "19:30",
+          "summary": "The new year gets off to a dramatic start as a pivotal day unfolds in Walford.",
+          "url": "https://www.tvmaze.com/episodes/3841712/eastenders-2027-01-01-01012027"
         }
       ]
     },
