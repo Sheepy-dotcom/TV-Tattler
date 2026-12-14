@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:45:35.631Z",
+  "generatedAt": "2026-12-14T11:58:10.192Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -133,6 +133,15 @@
           "airtime": "19:30",
           "summary": "The new year gets off to a dramatic start as a pivotal day unfolds in Walford.",
           "url": "https://www.tvmaze.com/episodes/3841712/eastenders-2027-01-01-01012027"
+        },
+        {
+          "season": 2027,
+          "number": 2,
+          "name": "04/01/2027",
+          "airdate": "2027-01-04",
+          "airtime": "06:00",
+          "summary": "The flash-forward builds to a dramatic climax as tensions reach breaking point.",
+          "url": "https://www.tvmaze.com/episodes/3856470/eastenders-2027-01-04-04012027"
         }
       ]
     },
