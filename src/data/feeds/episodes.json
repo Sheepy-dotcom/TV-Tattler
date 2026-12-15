@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T11:58:10.192Z",
+  "generatedAt": "2026-12-15T09:41:01.703Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 198,
-          "name": "14/12/2026",
-          "airdate": "2026-12-14",
-          "airtime": "06:00",
-          "summary": "Denise begins to reassess what's important. Fresh doubts leave Max and Linda at a crossroads. Gemma is determined to make a good impression on Yolande.",
-          "url": "https://www.tvmaze.com/episodes/3833125/eastenders-2026-12-14-14122026"
-        },
         {
           "season": 2026,
           "number": 199,
@@ -142,6 +133,15 @@
           "airtime": "06:00",
           "summary": "The flash-forward builds to a dramatic climax as tensions reach breaking point.",
           "url": "https://www.tvmaze.com/episodes/3856470/eastenders-2027-01-04-04012027"
+        },
+        {
+          "season": 2027,
+          "number": 3,
+          "name": "05/01/2027",
+          "airdate": "2027-01-05",
+          "airtime": "06:00",
+          "summary": "A surprise turn of events changes the course of the day.",
+          "url": "https://www.tvmaze.com/episodes/3856471/eastenders-2027-01-05-05012027"
         }
       ]
     },
@@ -162,15 +162,6 @@
       "name": "Hollyoaks",
       "tvmazeUrl": "https://www.tvmaze.com/shows/4175/hollyoaks",
       "episodes": [
-        {
-          "season": 32,
-          "number": 148,
-          "name": "Mon 14 Dec 2026",
-          "airdate": "2026-12-14",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3860727/hollyoaks-32x148-mon-14-dec-2026"
-        },
         {
           "season": 32,
           "number": 149,
