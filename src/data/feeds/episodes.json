@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:41:01.703Z",
+  "generatedAt": "2026-12-16T05:29:14.961Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 199,
-          "name": "15/12/2026",
-          "airdate": "2026-12-15",
-          "airtime": "06:00",
-          "summary": "Denise faces a different version of her future and sees all decisions have consequences.",
-          "url": "https://www.tvmaze.com/episodes/3833126/eastenders-2026-12-15-15122026"
-        },
         {
           "season": 2026,
           "number": 200,
@@ -142,6 +133,15 @@
           "airtime": "06:00",
           "summary": "A surprise turn of events changes the course of the day.",
           "url": "https://www.tvmaze.com/episodes/3856471/eastenders-2027-01-05-05012027"
+        },
+        {
+          "season": 2027,
+          "number": 4,
+          "name": "06/01/2027",
+          "airdate": "2027-01-06",
+          "airtime": "06:00",
+          "summary": "Devastating consequences leave one resident reeling.",
+          "url": "https://www.tvmaze.com/episodes/3856472/eastenders-2027-01-06-06012027"
         }
       ]
     },
@@ -149,7 +149,80 @@
       "slug": "coronation-street",
       "name": "Coronation Street",
       "tvmazeUrl": "https://www.tvmaze.com/shows/4139/coronation-street",
-      "episodes": []
+      "episodes": [
+        {
+          "season": 67,
+          "number": 232,
+          "name": "Fri 18 Dec",
+          "airdate": "2026-12-18",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3866353/coronation-street-67x232-fri-18-dec"
+        },
+        {
+          "season": 67,
+          "number": 233,
+          "name": "Mon 21 Dec",
+          "airdate": "2026-12-21",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3866354/coronation-street-67x233-mon-21-dec"
+        },
+        {
+          "season": 67,
+          "number": 234,
+          "name": "Tue 22 Dec",
+          "airdate": "2026-12-22",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3866355/coronation-street-67x234-tue-22-dec"
+        },
+        {
+          "season": 67,
+          "number": 235,
+          "name": "Wed 23 Dec",
+          "airdate": "2026-12-23",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3866357/coronation-street-67x235-wed-23-dec"
+        },
+        {
+          "season": 67,
+          "number": 236,
+          "name": "Thu 24 Dec",
+          "airdate": "2026-12-24",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3866358/coronation-street-67x236-thu-24-dec"
+        },
+        {
+          "season": 67,
+          "number": 237,
+          "name": "Fri 25 Dec",
+          "airdate": "2026-12-25",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3866359/coronation-street-67x237-fri-25-dec"
+        },
+        {
+          "season": 67,
+          "number": 238,
+          "name": "Sun 27 Dec",
+          "airdate": "2026-12-27",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3866360/coronation-street-67x238-sun-27-dec"
+        },
+        {
+          "season": 67,
+          "number": 239,
+          "name": "Mon 28 Dec",
+          "airdate": "2026-12-28",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3866361/coronation-street-67x239-mon-28-dec"
+        }
+      ]
     },
     {
       "slug": "emmerdale",
@@ -162,15 +235,6 @@
       "name": "Hollyoaks",
       "tvmazeUrl": "https://www.tvmaze.com/shows/4175/hollyoaks",
       "episodes": [
-        {
-          "season": 32,
-          "number": 149,
-          "name": "Tue 15 Dec 2026",
-          "airdate": "2026-12-15",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3860728/hollyoaks-32x149-tue-15-dec-2026"
-        },
         {
           "season": 32,
           "number": 150,
