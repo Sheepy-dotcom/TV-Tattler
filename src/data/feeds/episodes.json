@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:42:31.383Z",
+  "generatedAt": "2026-12-17T04:16:46.910Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 200,
-          "name": "16/12/2026",
-          "airdate": "2026-12-16",
-          "airtime": "06:00",
-          "summary": "A scheme is hatched between two unlikely allies. Lauren tries to cover her tracks. A Walford resident makes a life-changing decision.",
-          "url": "https://www.tvmaze.com/episodes/3833127/eastenders-2026-12-16-16122026"
-        },
         {
           "season": 2026,
           "number": 201,
@@ -142,6 +133,15 @@
           "airtime": "06:00",
           "summary": "Devastating consequences leave one resident reeling.",
           "url": "https://www.tvmaze.com/episodes/3856472/eastenders-2027-01-06-06012027"
+        },
+        {
+          "season": 2027,
+          "number": 5,
+          "name": "07/01/2027",
+          "airdate": "2027-01-07",
+          "airtime": "06:00",
+          "summary": "Secrets, suspicions and unanswered questions continue to mount.",
+          "url": "https://www.tvmaze.com/episodes/3856473/eastenders-2027-01-07-07012027"
         }
       ]
     },
@@ -235,15 +235,6 @@
       "name": "Hollyoaks",
       "tvmazeUrl": "https://www.tvmaze.com/shows/4175/hollyoaks",
       "episodes": [
-        {
-          "season": 32,
-          "number": 150,
-          "name": "Wed 16 Dec 2026",
-          "airdate": "2026-12-16",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3860729/hollyoaks-32x150-wed-16-dec-2026"
-        },
         {
           "season": 32,
           "number": 151,
