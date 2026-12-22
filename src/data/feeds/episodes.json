@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:58:07.924Z",
+  "generatedAt": "2026-12-22T05:50:27.188Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 202,
-          "name": "21/12/2026",
-          "airdate": "2026-12-21",
-          "airtime": "06:00",
-          "summary": "It's tense between the Fox-Brannings following Denise's decision. Peter acts on impulse. Linda is stressed by last-minute wedding plans.",
-          "url": "https://www.tvmaze.com/episodes/3841703/eastenders-2026-12-21-21122026"
-        },
         {
           "season": 2026,
           "number": 203,
@@ -143,15 +134,6 @@
       "episodes": [
         {
           "season": 67,
-          "number": 233,
-          "name": "Mon 21 Dec",
-          "airdate": "2026-12-21",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3866354/coronation-street-67x233-mon-21-dec"
-        },
-        {
-          "season": 67,
           "number": 234,
           "name": "Tue 22 Dec",
           "airdate": "2026-12-22",
@@ -216,62 +198,7 @@
       "slug": "hollyoaks",
       "name": "Hollyoaks",
       "tvmazeUrl": "https://www.tvmaze.com/shows/4175/hollyoaks",
-      "episodes": [
-        {
-          "season": 32,
-          "number": 151,
-          "name": "Christmas Episode 1",
-          "airdate": "2026-12-21",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3860730/hollyoaks-32x151-christmas-episode-1"
-        },
-        {
-          "season": 32,
-          "number": 152,
-          "name": "Christmas Episode 2",
-          "airdate": "2026-12-21",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3860731/hollyoaks-32x152-christmas-episode-2"
-        },
-        {
-          "season": 32,
-          "number": 153,
-          "name": "Christmas Episode 3",
-          "airdate": "2026-12-21",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3860732/hollyoaks-32x153-christmas-episode-3"
-        },
-        {
-          "season": 32,
-          "number": 154,
-          "name": "Christmas Episode 4",
-          "airdate": "2026-12-21",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3860733/hollyoaks-32x154-christmas-episode-4"
-        },
-        {
-          "season": 32,
-          "number": 155,
-          "name": "Christmas Episode 5",
-          "airdate": "2026-12-21",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3860734/hollyoaks-32x155-christmas-episode-5"
-        },
-        {
-          "season": 32,
-          "number": 156,
-          "name": "Christmas Episode 6",
-          "airdate": "2026-12-21",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3860735/hollyoaks-32x156-christmas-episode-6"
-        }
-      ]
+      "episodes": []
     }
   ]
 }
