@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:41:25.378Z",
+  "generatedAt": "2026-12-23T04:26:40.732Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 203,
-          "name": "22/12/2026",
-          "airdate": "2026-12-22",
-          "airtime": "06:00",
-          "summary": "Tension grows within the Beales and the Brannings. Kim remains firm on her position. Linda deals with an unexpected development.",
-          "url": "https://www.tvmaze.com/episodes/3841704/eastenders-2026-12-22-22122026"
-        },
         {
           "season": 2026,
           "number": 204,
@@ -132,15 +123,6 @@
       "name": "Coronation Street",
       "tvmazeUrl": "https://www.tvmaze.com/shows/4139/coronation-street",
       "episodes": [
-        {
-          "season": 67,
-          "number": 234,
-          "name": "Tue 22 Dec",
-          "airdate": "2026-12-22",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3866355/coronation-street-67x234-tue-22-dec"
-        },
         {
           "season": 67,
           "number": 235,
