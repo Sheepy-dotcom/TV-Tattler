@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:29:08.675Z",
+  "generatedAt": "2026-12-24T04:33:48.418Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 204,
-          "name": "23/12/2026",
-          "airdate": "2026-12-23",
-          "airtime": "06:00",
-          "summary": "The women of Walford prepare to celebrate Linda's hen party. Max and Ian have to join forces. Kat struggles in the lead-up to Christmas.",
-          "url": "https://www.tvmaze.com/episodes/3841705/eastenders-2026-12-23-23122026"
-        },
         {
           "season": 2026,
           "number": 205,
@@ -123,15 +114,6 @@
       "name": "Coronation Street",
       "tvmazeUrl": "https://www.tvmaze.com/shows/4139/coronation-street",
       "episodes": [
-        {
-          "season": 67,
-          "number": 235,
-          "name": "Wed 23 Dec",
-          "airdate": "2026-12-23",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3866357/coronation-street-67x235-wed-23-dec"
-        },
         {
           "season": 67,
           "number": 236,
