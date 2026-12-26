@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:23:13.992Z",
+  "generatedAt": "2026-12-26T04:11:38.933Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,24 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 206,
-          "name": "25/12/2026 (Part 1)",
-          "airdate": "2026-12-25",
-          "airtime": "19:40",
-          "summary": "The residents of Walford prepare to celebrate Christmas, but events are soon derailed by shocking discoveries.",
-          "url": "https://www.tvmaze.com/episodes/3841707/eastenders-2026-12-25-25122026-part-1"
-        },
-        {
-          "season": 2026,
-          "number": 207,
-          "name": "25/12/2026 (Part 2)",
-          "airdate": "2026-12-25",
-          "airtime": "22:10",
-          "summary": "The day's events are soon derailed by shocking discoveries.",
-          "url": "https://www.tvmaze.com/episodes/3841708/eastenders-2026-12-25-25122026-part-2"
-        },
         {
           "season": 2026,
           "number": 208,
@@ -97,6 +79,42 @@
           "airtime": "06:00",
           "summary": "Secrets, suspicions and unanswered questions continue to mount.",
           "url": "https://www.tvmaze.com/episodes/3856473/eastenders-2027-01-07-07012027"
+        },
+        {
+          "season": 2027,
+          "number": 6,
+          "name": "11/01/2027",
+          "airdate": "2027-01-11",
+          "airtime": "06:00",
+          "summary": "Ned and Nicola continue to feud. Joel gets an unexpected surprise when his mum shows up.",
+          "url": "https://www.tvmaze.com/episodes/3872923/eastenders-2027-01-11-11012027"
+        },
+        {
+          "season": 2027,
+          "number": 7,
+          "name": "12/01/2027",
+          "airdate": "2027-01-12",
+          "airtime": "06:00",
+          "summary": "Joel is left questioning Cleo's motives as he spends more time with her. Vicki finds herself unexpectedly conflicted.",
+          "url": "https://www.tvmaze.com/episodes/3872924/eastenders-2027-01-12-12012027"
+        },
+        {
+          "season": 2027,
+          "number": 8,
+          "name": "13/01/2027",
+          "airdate": "2027-01-13",
+          "airtime": "06:00",
+          "summary": "Denise awaits important hospital news while focusing on Raymond's birthday celebrations. Cleo's presence in Walford attracts attention from some residents and concern from others.",
+          "url": "https://www.tvmaze.com/episodes/3872925/eastenders-2027-01-13-13012027"
+        },
+        {
+          "season": 2027,
+          "number": 9,
+          "name": "14/01/2027",
+          "airdate": "2027-01-14",
+          "airtime": "06:00",
+          "summary": "Peter reaches breaking point as he struggles to cope. Sharon confronts Cleo, unhappy about her behaviour.",
+          "url": "https://www.tvmaze.com/episodes/3872926/eastenders-2027-01-14-14012027"
         }
       ]
     },
@@ -105,15 +123,6 @@
       "name": "Coronation Street",
       "tvmazeUrl": "https://www.tvmaze.com/shows/4139/coronation-street",
       "episodes": [
-        {
-          "season": 67,
-          "number": 237,
-          "name": "Fri 25 Dec",
-          "airdate": "2026-12-25",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3866359/coronation-street-67x237-fri-25-dec"
-        },
         {
           "season": 67,
           "number": 238,
