@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:18:29.731Z",
+  "generatedAt": "2026-12-27T03:52:50.529Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 208,
-          "name": "26/12/2026",
-          "airdate": "2026-12-26",
-          "airtime": "06:00",
-          "summary": "As Christmas fallout continues, old wounds prove difficult to heal.Relationships are tested as some residents look to the future while others remain stuck in the past.",
-          "url": "https://www.tvmaze.com/episodes/3841709/eastenders-2026-12-26-26122026"
-        },
         {
           "season": 2026,
           "number": 209,
