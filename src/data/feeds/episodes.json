@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:47:29.632Z",
+  "generatedAt": "2026-12-28T04:18:17.661Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -114,15 +114,6 @@
       "name": "Coronation Street",
       "tvmazeUrl": "https://www.tvmaze.com/shows/4139/coronation-street",
       "episodes": [
-        {
-          "season": 67,
-          "number": 238,
-          "name": "Sun 27 Dec",
-          "airdate": "2026-12-27",
-          "airtime": "07:00",
-          "summary": "",
-          "url": "https://www.tvmaze.com/episodes/3866360/coronation-street-67x238-sun-27-dec"
-        },
         {
           "season": 67,
           "number": 239,
