@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:20:35.797Z",
+  "generatedAt": "2026-12-29T13:34:51.080Z",
   "people": {
     "william-roache": {
       "source": "wikidata",
@@ -148,7 +148,6 @@
       "source": "wikidata",
       "qid": "Q6136217",
       "wikipedia": "https://en.wikipedia.org/wiki/James_Hooton",
-      "dateOfBirth": "1973-01-01",
       "imageSuggestion": {
         "file": "File:James_Hooton_2023.jpg",
         "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/James_Hooton_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -565,7 +564,7 @@
       "source": "wikidata",
       "qid": "Q111908877",
       "wikipedia": "https://en.wikipedia.org/wiki/Colson_Smith",
-      "dateOfBirth": "1998-01-01",
+      "dateOfBirth": "1998-08-13",
       "imageSuggestion": {
         "file": "File:Colson_Smith.png",
         "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Colson_Smith.png/1280px-Colson_Smith.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
