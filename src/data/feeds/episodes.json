@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:11:03.318Z",
+  "generatedAt": "2026-12-31T04:42:55.662Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 209,
-          "name": "30/12/2026",
-          "airdate": "2026-12-30",
-          "airtime": "06:00",
-          "summary": "Plans begin to unravel as pressure mounts for several Albert Square residents.",
-          "url": "https://www.tvmaze.com/episodes/3841710/eastenders-2026-12-30-30122026"
-        },
         {
           "season": 2026,
           "number": 210,
