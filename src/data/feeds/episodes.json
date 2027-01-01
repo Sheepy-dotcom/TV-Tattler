@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:03:00.010Z",
+  "generatedAt": "2027-01-01T04:58:06.595Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2026,
-          "number": 210,
-          "name": "31/12/2026",
-          "airdate": "2026-12-31",
-          "airtime": "06:00",
-          "summary": "As Walford prepares to welcome the New Year, anticipation builds across the Square.",
-          "url": "https://www.tvmaze.com/episodes/3841711/eastenders-2026-12-31-31122026"
-        },
         {
           "season": 2027,
           "number": 1,
