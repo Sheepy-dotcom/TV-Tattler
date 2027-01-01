@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:58:06.595Z",
+  "generatedAt": "2027-01-01T14:21:03.753Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -101,7 +101,98 @@
       "slug": "emmerdale",
       "name": "Emmerdale",
       "tvmazeUrl": "https://www.tvmaze.com/shows/2548/emmerdale",
-      "episodes": []
+      "episodes": [
+        {
+          "season": 56,
+          "number": 1,
+          "name": "Friday 1st January",
+          "airdate": "2027-01-01",
+          "airtime": "07:00",
+          "summary": "Worries are mounting for Belle, while an invitation is extended to someone and Graham forces a confrontation.",
+          "url": "https://www.tvmaze.com/episodes/3878002/emmerdale-56x01-friday-1st-january"
+        },
+        {
+          "season": 56,
+          "number": 2,
+          "name": "Sunday 3rd January",
+          "airdate": "2027-01-03",
+          "airtime": "07:00",
+          "summary": "Belle is left sickened, while Graham seeks revenge and Thea barters with Joe.",
+          "url": "https://www.tvmaze.com/episodes/3878003/emmerdale-56x02-sunday-3rd-january"
+        },
+        {
+          "season": 56,
+          "number": 3,
+          "name": "Monday 4th January",
+          "airdate": "2027-01-04",
+          "airtime": "07:00",
+          "summary": "Kammy is trapped, while Kim is unaware of the danger she is in and Joe is left unconscious.",
+          "url": "https://www.tvmaze.com/episodes/3878004/emmerdale-56x03-monday-4th-january"
+        },
+        {
+          "season": 56,
+          "number": 4,
+          "name": "Tuesday 5th January",
+          "airdate": "2027-01-05",
+          "airtime": "07:00",
+          "summary": "Tom reveals his plan, Kim is terrified and Joe's terrors grow.",
+          "url": "https://www.tvmaze.com/episodes/3878005/emmerdale-56x04-tuesday-5th-january"
+        },
+        {
+          "season": 56,
+          "number": 5,
+          "name": "Wednesday 6th January",
+          "airdate": "2027-01-06",
+          "airtime": "07:00",
+          "summary": "Tom's evil plan might finally be fulfilled, while Kim is in a panic and Gabby is terrified.",
+          "url": "https://www.tvmaze.com/episodes/3878006/emmerdale-56x05-wednesday-6th-january"
+        },
+        {
+          "season": 56,
+          "number": 6,
+          "name": "Thursday 7th January",
+          "airdate": "2027-01-07",
+          "airtime": "07:00",
+          "summary": "Kim is motionless, while Gabby collapses into fits of tears and someone reports the sounds of a gunshot at Home Farm.",
+          "url": "https://www.tvmaze.com/episodes/3878007/emmerdale-56x06-thursday-7th-january"
+        },
+        {
+          "season": 56,
+          "number": 7,
+          "name": "Friday 8th January",
+          "airdate": "2027-01-08",
+          "airtime": "07:00",
+          "summary": "Gabby is petrified, while the police examine the scene and a life hangs in the balance.",
+          "url": "https://www.tvmaze.com/episodes/3878008/emmerdale-56x07-friday-8th-january"
+        },
+        {
+          "season": 56,
+          "number": 8,
+          "name": "Monday 11th January",
+          "airdate": "2027-01-11",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3878009/emmerdale-56x08-monday-11th-january"
+        },
+        {
+          "season": 56,
+          "number": 9,
+          "name": "Wednesday 13th January",
+          "airdate": "2027-01-13",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3878010/emmerdale-56x09-wednesday-13th-january"
+        },
+        {
+          "season": 56,
+          "number": 10,
+          "name": "Thursday 14th January",
+          "airdate": "2027-01-14",
+          "airtime": "07:00",
+          "summary": "",
+          "url": "https://www.tvmaze.com/episodes/3878011/emmerdale-56x10-thursday-14th-january"
+        }
+      ]
     },
     {
       "slug": "hollyoaks",
