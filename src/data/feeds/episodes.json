@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:08:19.562Z",
+  "generatedAt": "2027-01-02T04:30:21.467Z",
   "source": "TVmaze",
   "windowDays": 21,
   "shows": [
@@ -8,15 +8,6 @@
       "name": "EastEnders",
       "tvmazeUrl": "https://www.tvmaze.com/shows/793/eastenders",
       "episodes": [
-        {
-          "season": 2027,
-          "number": 1,
-          "name": "01/01/2027",
-          "airdate": "2027-01-01",
-          "airtime": "19:30",
-          "summary": "The new year gets off to a dramatic start as a pivotal day unfolds in Walford.",
-          "url": "https://www.tvmaze.com/episodes/3841712/eastenders-2027-01-01-01012027"
-        },
         {
           "season": 2027,
           "number": 2,
@@ -102,15 +93,6 @@
       "name": "Emmerdale",
       "tvmazeUrl": "https://www.tvmaze.com/shows/2548/emmerdale",
       "episodes": [
-        {
-          "season": 56,
-          "number": 1,
-          "name": "Friday 1st January",
-          "airdate": "2027-01-01",
-          "airtime": "07:00",
-          "summary": "Worries are mounting for Belle, while an invitation is extended to someone and Graham forces a confrontation.",
-          "url": "https://www.tvmaze.com/episodes/3878002/emmerdale-56x01-friday-1st-january"
-        },
         {
           "season": 56,
           "number": 2,
